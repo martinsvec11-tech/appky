@@ -9,6 +9,9 @@
   const pis = id => { try { localStorage.setItem(KLIC, id); } catch (e) { /* jen do zavření */ } };
   const url = id => 'https://script.google.com/macros/s/' + id + '/exec';
   const jakoAppka = matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches;
+  // návody se liší pro mobil a počítač
+  const mobil = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  document.querySelectorAll('[data-kde]').forEach(x => { x.hidden = x.dataset.kde !== (mobil ? 'mobil' : 'pc'); });
   let id = cti(), bezi = false, cas = 0, okno = null, chceInstal = !jakoAppka;
   try { if (sessionStorage.getItem(KLIC + '-bez')) chceInstal = false; } catch (e) { /* nevadí */ }
 
@@ -53,7 +56,7 @@
     const n = nabidka; nabidka = null; $('i-btn').hidden = true; $('i-navod').hidden = false;
     n.prompt(); await n.userChoice;
   };
-  addEventListener('appinstalled', () => { ukaz('instal', 'Nainstalováno. Deník teď otevírej z ikony na ploše.'); $('i-btn').hidden = true; $('i-navod').hidden = true; });
+  addEventListener('appinstalled', () => { ukaz('instal', 'Nainstalováno. Deník teď otevírej z jeho ikony.'); $('i-btn').hidden = true; $('i-navod').hidden = true; });
 
   // odkaz s adresou: …/denik/#a=<kód nasazení>. Část za # se nikam neposílá.
   const zOdkazu = zAdresy((location.hash.match(/^#a=(.+)$/) || [])[1] || '');
