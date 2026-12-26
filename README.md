@@ -7,3 +7,5 @@ Obal, díky kterému jde webovou appku nainstalovat do mobilu a otevřít na cel
 - Kdo si otevře tuhle stránku, bez adresy a přihlášení se nikam nedostane.
 
 Další appka = nová složka vedle `denik/` s vlastním `index.html`, `manifest.webmanifest` a ikonami. `obal.js` a `obal.css` jsou společné. Appka sama musí povolit zobrazení uvnitř téhle stránky a po spuštění poslat zprávu `{denik: 'bezi'}`.
+
+`sipky/` používá společný `obal.css`, ale má vlastní `spust.js` a `vzhled.css`: potřebuje navíc nezhasínající displej, zvuk a celou obrazovku i bez horní lišty Androidu. Při opravě v `obal.js` proto zkontroluj i `sipky/spust.js`.

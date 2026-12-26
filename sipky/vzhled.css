@@ -1,0 +1,11 @@
+/* barvy šipek a místo kolem výřezu na kameru; zbytek je společný v ../obal.css */
+html,body,#ram,#ram iframe,#kryt{background:#0e1b18}
+body{color:#f1f6f3}
+#ram{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#ram iframe{position:static}
+#karta img{border-radius:22px}
+input,button,a{background:#203a34;border-color:#2a4a42;color:#f1f6f3}
+input{background:#162824}
+.hl{background:#0d8a5f;border-color:#0d8a5f;color:#fff}
+.odk{background:none;color:#9bb3aa}.mal{color:#9bb3aa}
+:focus-visible{outline-color:#f6c453}
