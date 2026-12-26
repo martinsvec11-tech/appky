@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trenérský deník</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#191512">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com https://accounts.google.com; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona-192.png">
+<link rel="apple-touch-icon" href="ikona-192.png">
+<link rel="stylesheet" href="../obal.css">
+</head>
+<body data-klic="denik">
+<div id="ram"></div>
+<div id="kryt">
+  <main id="karta">
+    <img src="ikona-192.png" width="72" height="72" alt="">
+    <h1>Trenérský deník</h1>
+    <p id="stav" role="status">Otevírám deník…</p>
+
+    <form id="f-adresa" hidden>
+      <label for="adresa">Adresa deníku</label>
+      <input id="adresa" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://script.google.com/…/exec">
+      <button class="hl" type="submit">Uložit a otevřít</button>
+      <p class="mal">Adresa zůstane jen v tomhle zařízení.</p>
+    </form>
+
+    <div id="zmena" hidden>
+      <div class="rad"><button class="hl" type="button" id="z-ne">Nechat původní</button><button type="button" id="z-ano">Použít novou</button></div>
+    </div>
+
+    <div id="instal" hidden>
+      <button class="hl" type="button" id="i-btn" hidden>Nainstalovat do mobilu</button>
+      <p id="i-navod">V Chromu klepni vpravo nahoře na <b>⋮</b>, pak <b>Přidat na plochu</b> a <b>Nainstalovat</b>.</p>
+      <button type="button" id="i-dal">Pokračovat bez instalace</button>
+    </div>
+
+    <div id="pomoc" hidden>
+      <ol>
+        <li>Klepni na <b>Přihlásit se</b>, otevře se deník v Chromu. Přihlas se tam svým Google účtem.</li>
+        <li>Vrať se sem a dej <b>Zkusit znovu</b>.</li>
+        <li>Když to nepomůže: Chrome → Nastavení → Nastavení webu → Soubory cookie třetích stran → povolit.</li>
+      </ol>
+      <div class="rad"><button class="hl" type="button" id="p-znovu">Zkusit znovu</button><a id="p-prihl" target="_blank" rel="noopener">Přihlásit se</a></div>
+      <div class="rad"><button type="button" class="odk" id="p-skryt">Ukázat, co se načetlo</button><button type="button" class="odk" id="p-adresa">Změnit adresu</button></div>
+    </div>
+  </main>
+</div>
+<script src="../obal.js"></script>
+</body>
+</html>
