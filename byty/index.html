@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Byty</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f1f1f3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com https://accounts.google.com; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona-192.png">
+<link rel="apple-touch-icon" href="ikona-192.png">
+<link rel="stylesheet" href="../obal.css">
+<link rel="stylesheet" href="vzhled.css">
+</head>
+<body data-klic="byty">
+<div id="ram"></div>
+<div id="kryt">
+  <main id="karta">
+    <img src="ikona-192.png" width="72" height="72" alt="">
+    <h1>Byty</h1>
+    <p id="stav" role="status">Otevírám byty…</p>
+
+    <form id="f-adresa" hidden>
+      <label for="adresa">Adresa appky</label>
+      <input id="adresa" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://script.google.com/…/exec">
+      <button class="hl" type="submit">Uložit a otevřít</button>
+      <p class="mal">Adresa zůstane jen v tomhle zařízení.</p>
+    </form>
+
+    <div id="zmena" hidden>
+      <div class="rad"><button class="hl" type="button" id="z-ne">Nechat původní</button><button type="button" id="z-ano">Použít novou</button></div>
+    </div>
+
+    <div id="instal" hidden>
+      <button class="hl" type="button" id="i-btn" hidden>Nainstalovat</button>
+      <div id="i-navod">
+        <p data-kde="mobil">V Chromu klepni vpravo nahoře na <b>⋮</b>, pak <b>Přidat na plochu</b> a <b>Nainstalovat</b>.</p>
+        <p data-kde="pc" hidden>V Chromu klikni na ikonku instalace vpravo v řádku s adresou. Když tam není: <b>⋮</b> → <b>Odeslat, uložit a sdílet</b> → <b>Nainstalovat stránku jako aplikaci</b>.</p>
+      </div>
+      <button type="button" id="i-dal">Pokračovat bez instalace</button>
+    </div>
+
+    <div id="pomoc" hidden>
+      <ol>
+        <li>Klepni na <b>Přihlásit se</b>. Byty se otevřou v prohlížeči, přihlas se tam svým Google účtem.</li>
+        <li>Vrať se sem a dej <b>Zkusit znovu</b>.</li>
+        <li>Pořád nic, nebo vidíš chybu 401? Chrome blokuje přihlášení uvnitř appky. Povol výjimku:
+          <span data-kde="mobil"><b>⋮</b> → <b>Nastavení</b> → <b>Nastavení webu</b> → <b>Soubory cookie třetích stran</b> → <b>Přidat web</b></span>
+          <span data-kde="pc" hidden><b>⋮</b> → <b>Nastavení</b> → <b>Ochrana soukromí a zabezpečení</b> → <b>Soubory cookie třetích stran</b> → u povolených webů <b>Přidat</b></span>
+          a vlož tuhle adresu: <code>martinsvec11-tech.github.io</code></li>
+      </ol>
+      <div class="rad"><button class="hl" type="button" id="p-znovu">Zkusit znovu</button><a id="p-prihl" target="_blank" rel="noopener">Přihlásit se</a></div>
+      <div class="rad"><button type="button" class="odk" id="p-skryt">Ukázat, co se načetlo</button><button type="button" class="odk" id="p-adresa">Změnit adresu</button></div>
+    </div>
+  </main>
+</div>
+<script src="spust.js"></script>
+</body>
+</html>

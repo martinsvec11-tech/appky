@@ -1,0 +1,10 @@
+:root{color-scheme:light}
+html,body,#ram,#ram iframe,#kryt{background:#f1f1f3}
+html,body{color:#15161a}
+input{background:#fff;border-color:#8d909b}
+button,a{color:#15161a;background:#fff;border-color:#15161a}
+.hl{background:#2443e6;border-color:#2443e6;color:#fff}
+.odk{background:none;color:#5c5f69}
+.mal{color:#5c5f69}
+code{background:#e4e5ea}
+:focus-visible{outline-color:#2443e6}

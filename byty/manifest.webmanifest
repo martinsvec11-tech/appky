@@ -1,0 +1,17 @@
+{
+  "id": "/appky/byty/",
+  "name": "Správa bytů",
+  "short_name": "Byty",
+  "description": "Nájmy, platby a měřiče",
+  "lang": "cs",
+  "start_url": "/appky/byty/",
+  "scope": "/appky/byty/",
+  "display": "standalone",
+  "background_color": "#f1f1f3",
+  "theme_color": "#f1f1f3",
+  "icons": [
+    {"src": "ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikona-maska-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
