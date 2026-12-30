@@ -37,8 +37,12 @@
   addEventListener('online', () => { if (id && okno && !bezi) otevri(); });
   // šipky se ozvou, jakmile se uvnitř rozběhnou
   addEventListener('message', e => {
-    if (!/^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/.test(e.origin) || !e.data || e.data.denik !== 'bezi') return;
+    if (!/^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/.test(e.origin) || !e.data) return;
+    // je venku nová verze a hráč ťukl na Aktualizovat: šipky se načtou znovu
+    if (e.data.sipky === 'znovu' && id) { otevri(); if (navigator.onLine) $('stav').textContent = 'Načítám novou verzi…'; return; }
+    if (e.data.denik !== 'bezi') return;
     bezi = true; clearTimeout(cas);
+    if (e.source) e.source.postMessage({ obal: 'sipky' }, e.origin); // ať appka ví, že ji tahle stránka umí načíst znovu
     if (chceInstal) ukaz('instal', 'Šipky fungují. Teď je nainstaluj, ať běží na celou obrazovku bez lišty.'); else hraj();
   });
 
