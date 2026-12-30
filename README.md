@@ -10,4 +10,6 @@ Další appka = nová složka vedle `denik/` s vlastním `index.html`, `manifest
 
 `sipky/` používá společný `obal.css`, ale má vlastní `spust.js` a `vzhled.css`: potřebuje navíc nezhasínající displej, zvuk a celou obrazovku i bez horní lišty Androidu. Při opravě v `obal.js` proto zkontroluj i `sipky/spust.js`.
 
+Šipky umí načíst novou verzi tlačítkem: stránka jim po spuštění odpoví `{obal: 'sipky'}` a na zprávu `{sipky: 'znovu'}` je načte znovu.
+
 `byty/` (Správa bytů) má kvůli jiným textům a zprávě `{byty: 'bezi'}` taky vlastní `spust.js` a `vzhled.css`. Při opravě v `obal.js` zkontroluj i `byty/spust.js`.
