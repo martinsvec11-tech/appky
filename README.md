@@ -13,3 +13,5 @@ Další appka = nová složka vedle `denik/` s vlastním `index.html`, `manifest
 Šipky umí načíst novou verzi tlačítkem: stránka jim po spuštění odpoví `{obal: 'sipky'}` a na zprávu `{sipky: 'znovu'}` je načte znovu.
 
 `byty/` (Správa bytů) má kvůli jiným textům a zprávě `{byty: 'bezi'}` taky vlastní `spust.js` a `vzhled.css`. Při opravě v `obal.js` zkontroluj i `byty/spust.js`.
+
+`launch_handler` v manifestu (`byty/`, `denik/`) zařídí, že druhé otevření z ikony jen vytáhne dopředu už otevřené okno. Platí jen pro appku nainstalovanou přes obal. Chrome si změnu manifestu načte sám, může to trvat asi den a appka se přitom musí jednou zavřít a otevřít.

@@ -7,6 +7,7 @@
   "start_url": "/appky/byty/",
   "scope": "/appky/byty/",
   "display": "standalone",
+  "launch_handler": {"client_mode": "focus-existing"},
   "background_color": "#f1f1f3",
   "theme_color": "#f1f1f3",
   "icons": [
